@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:AGP 내추럴 프로 퀄리파이어
+BEGIN:VEVENT
+UID:agp-natural-pro-close-20270620@workout.gadeul
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:접수 마감: AGP 내추럴 프로 퀄리파이어
+DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:agp-natural-pro-day-20270627@workout.gadeul
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:AGP 내추럴 프로 퀄리파이어
+DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:agp-natural-pro-close-20271024@workout.gadeul
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY:접수 마감: AGP 내추럴 프로 퀄리파이어
+DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:agp-natural-pro-day-20271031@workout.gadeul
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:AGP 내추럴 프로 퀄리파이어
+DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
