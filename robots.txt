@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://hyeoks-100-apps.github.io/soejaengideul/sitemap.xml
+Sitemap: https://soejaengideul.com/sitemap.xml
