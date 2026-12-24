@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:쇠쟁이들 힘
+BEGIN:VEVENT
+UID:crossfit-open-open-20270108@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:접수 시작: 크로스핏 오픈
+DESCRIPTION:https://games.crossfit.com/open\n날짜는 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kott-seoul-close-20270118@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:접수 마감: 킹 오브 더 테이블 서울
+DESCRIPTION:https://www.armwrestling.or.kr/competition\n날짜는 바뀔 
+ 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kott-seoul-day-20270123@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:킹 오브 더 테이블 서울
+DESCRIPTION:https://www.armwrestling.or.kr/competition\n날짜는 바뀔 
+ 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rokpl-heartbreakers-day-20270213@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:ROKPL 하트브레이커스
+DESCRIPTION:https://rokpl.com/events\n날짜는 바뀔 수 있어요. 공
+ 식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:crossfit-open-day-20270218@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270310
+SUMMARY:크로스핏 오픈
+DESCRIPTION:https://games.crossfit.com/open\n날짜는 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rokpl-king-day-20270327@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:ROKPL 리턴 오브 더 킹
+DESCRIPTION:https://rokpl.com/events\n날짜는 바뀔 수 있어요. 공
+ 식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hyrox-incheon-day-20270513@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270517
+SUMMARY:하이록스 인천
+DESCRIPTION:https://hyroxsouthkorea.com/event/hyrox-incheon/\n날짜는 
+ 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:킹 오브 더 테이블 서울
+BEGIN:VEVENT
+UID:kott-seoul-close-20270118@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:접수 마감: 킹 오브 더 테이블 서울
+DESCRIPTION:https://www.armwrestling.or.kr/competition\n날짜는 바뀔 
+ 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kott-seoul-day-20270123@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:킹 오브 더 테이블 서울
+DESCRIPTION:https://www.armwrestling.or.kr/competition\n날짜는 바뀔 
+ 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

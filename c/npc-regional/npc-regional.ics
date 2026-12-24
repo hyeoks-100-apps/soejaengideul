@@ -4,10 +4,10 @@ PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
 X-WR-CALNAME:NPC 리저널 (AGP)
 BEGIN:VEVENT
-UID:npc-regional-close-20270411@workout.gadeul
+UID:npc-regional-close-20270410@workout.gadeul
 DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20270411
-DTEND;VALUE=DATE:20270412
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
 SUMMARY:접수 마감: NPC 리저널 (AGP)
 DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
  어요. 공식 안내를 확인하세요.
@@ -24,10 +24,10 @@ DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:npc-regional-close-20270425@workout.gadeul
+UID:npc-regional-close-20270423@workout.gadeul
 DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20270425
-DTEND;VALUE=DATE:20270426
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
 SUMMARY:접수 마감: NPC 리저널 (AGP)
 DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
  어요. 공식 안내를 확인하세요.

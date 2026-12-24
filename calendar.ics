@@ -4,13 +4,33 @@ PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
 X-WR-CALNAME:쇠쟁이들
 BEGIN:VEVENT
-UID:crossfit-open-open-20270107@workout.gadeul
+UID:crossfit-open-open-20270108@workout.gadeul
 DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270108
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
 SUMMARY:접수 시작: 크로스핏 오픈
 DESCRIPTION:https://games.crossfit.com/open\n날짜는 바뀔 수 있어
  요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kott-seoul-close-20270118@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:접수 마감: 킹 오브 더 테이블 서울
+DESCRIPTION:https://www.armwrestling.or.kr/competition\n날짜는 바뀔 
+ 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kott-seoul-day-20270123@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:킹 오브 더 테이블 서울
+DESCRIPTION:https://www.armwrestling.or.kr/competition\n날짜는 바뀔 
+ 수 있어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -24,10 +44,10 @@ DESCRIPTION:https://rokpl.com/events\n날짜는 바뀔 수 있어요. 공
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:crossfit-open-day-20270217@workout.gadeul
+UID:crossfit-open-day-20270218@workout.gadeul
 DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20270217
-DTEND;VALUE=DATE:20270309
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270310
 SUMMARY:크로스핏 오픈
 DESCRIPTION:https://games.crossfit.com/open\n날짜는 바뀔 수 있어
  요. 공식 안내를 확인하세요.
@@ -54,6 +74,16 @@ DESCRIPTION:https://rokpl.com/events\n날짜는 바뀔 수 있어요. 공
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:npc-regional-close-20270410@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:접수 마감: NPC 리저널 (AGP)
+DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:monsterzym-regional-day-20270410@workout.gadeul
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270410
@@ -64,21 +94,21 @@ DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:npc-regional-close-20270411@workout.gadeul
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20270411
-DTEND;VALUE=DATE:20270412
-SUMMARY:접수 마감: NPC 리저널 (AGP)
-DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:npc-regional-day-20270417@workout.gadeul
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:NPC 리저널 (AGP)
+DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:npc-regional-close-20270423@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:접수 마감: NPC 리저널 (AGP)
 DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
  어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
@@ -102,16 +132,6 @@ DTEND;VALUE=DATE:20270425
 SUMMARY:몬스터짐 NPC 리저널
 DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
  n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:npc-regional-close-20270425@workout.gadeul
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20270425
-DTEND;VALUE=DATE:20270426
-SUMMARY:접수 마감: NPC 리저널 (AGP)
-DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -295,6 +315,16 @@ DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:monsterzym-pro-day-20270911@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:몬스터짐 프로 오픈
+DESCRIPTION:https://www.ifbbpro.com/schedule/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:npc-regional-close-20270912@workout.gadeul
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270912
@@ -345,6 +375,16 @@ DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:monsterzym-pro-day-20271009@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:몬스터짐 프로 오픈
+DESCRIPTION:https://www.ifbbpro.com/schedule/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:npc-regional-close-20271010@workout.gadeul
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271010
@@ -372,6 +412,16 @@ DTEND;VALUE=DATE:20271024
 SUMMARY:몬스터짐 NPC 리저널
 DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
  n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:monsterzym-pro-day-20271023@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+SUMMARY:몬스터짐 프로 오픈
+DESCRIPTION:https://www.ifbbpro.com/schedule/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

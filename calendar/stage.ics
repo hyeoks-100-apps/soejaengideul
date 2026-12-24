@@ -1,0 +1,417 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:쇠쟁이들 무대
+BEGIN:VEVENT
+UID:monsterzym-regional-day-20270327@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:몬스터짐 NPC 리저널
+DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:npc-regional-close-20270410@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:접수 마감: NPC 리저널 (AGP)
+DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:monsterzym-regional-day-20270410@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:몬스터짐 NPC 리저널
+DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:npc-regional-day-20270417@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:NPC 리저널 (AGP)
+DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:npc-regional-close-20270423@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:접수 마감: NPC 리저널 (AGP)
+DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gyeongnam-day-20270424@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:경남 챔피언십
+DESCRIPTION:https://www.bodybuilding.or.kr/contest_city/?idx=176955824&bm
+ ode=view\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세
+ 요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:monsterzym-regional-day-20270424@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:몬스터짐 NPC 리저널
+DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:npc-regional-day-20270501@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:NPC 리저널 (AGP)
+DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:monsterzym-regional-day-20270508@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:몬스터짐 NPC 리저널
+DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:monsterzym-regional-day-20270522@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:몬스터짐 NPC 리저널
+DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:npc-regional-close-20270523@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:접수 마감: NPC 리저널 (AGP)
+DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:agp-pro-qualifier-close-20270523@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:접수 마감: AGP 프로 퀄리파이어
+DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:npc-regional-day-20270530@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:NPC 리저널 (AGP)
+DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:agp-pro-qualifier-day-20270530@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:AGP 프로 퀄리파이어
+DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:monsterzym-pro-day-20270613@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:몬스터짐 프로 오픈
+DESCRIPTION:https://www.ifbbpro.com/schedule/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:npc-regional-close-20270620@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:접수 마감: NPC 리저널 (AGP)
+DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:agp-natural-pro-close-20270620@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:접수 마감: AGP 내추럴 프로 퀄리파이어
+DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:npc-regional-day-20270627@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:NPC 리저널 (AGP)
+DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:agp-natural-pro-day-20270627@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:AGP 내추럴 프로 퀄리파이어
+DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:monsterzym-regional-day-20270710@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:몬스터짐 NPC 리저널
+DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:monsterzym-regional-day-20270724@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+SUMMARY:몬스터짐 NPC 리저널
+DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:monsterzym-regional-day-20270814@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:몬스터짐 NPC 리저널
+DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:monsterzym-regional-day-20270828@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:몬스터짐 NPC 리저널
+DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:monsterzym-regional-day-20270911@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:몬스터짐 NPC 리저널
+DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:monsterzym-pro-day-20270911@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:몬스터짐 프로 오픈
+DESCRIPTION:https://www.ifbbpro.com/schedule/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:npc-regional-close-20270912@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:접수 마감: NPC 리저널 (AGP)
+DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ao-korea-close-20270918@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+SUMMARY:접수 마감: 아마추어 올림피아 코리아
+DESCRIPTION:https://ifbbprokorea.com/schedule/aokorea/\n날짜는 바뀔 
+ 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:npc-regional-day-20270919@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:NPC 리저널 (AGP)
+DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ao-korea-day-20270924@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270926
+SUMMARY:아마추어 올림피아 코리아
+DESCRIPTION:https://ifbbprokorea.com/schedule/aokorea/\n날짜는 바뀔 
+ 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:monsterzym-regional-day-20271009@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:몬스터짐 NPC 리저널
+DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:monsterzym-pro-day-20271009@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:몬스터짐 프로 오픈
+DESCRIPTION:https://www.ifbbpro.com/schedule/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:npc-regional-close-20271010@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:접수 마감: NPC 리저널 (AGP)
+DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:npc-regional-day-20271017@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271018
+SUMMARY:NPC 리저널 (AGP)
+DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:monsterzym-regional-day-20271023@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+SUMMARY:몬스터짐 NPC 리저널
+DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:monsterzym-pro-day-20271023@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+SUMMARY:몬스터짐 프로 오픈
+DESCRIPTION:https://www.ifbbpro.com/schedule/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:npc-regional-close-20271024@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY:접수 마감: NPC 리저널 (AGP)
+DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:agp-natural-pro-close-20271024@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY:접수 마감: AGP 내추럴 프로 퀄리파이어
+DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:npc-regional-day-20271031@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:NPC 리저널 (AGP)
+DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:agp-natural-pro-day-20271031@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:AGP 내추럴 프로 퀄리파이어
+DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:monsterzym-regional-day-20271106@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:몬스터짐 NPC 리저널
+DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:monsterzym-regional-day-20271120@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
+SUMMARY:몬스터짐 NPC 리저널
+DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
