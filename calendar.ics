@@ -24,6 +24,16 @@ DESCRIPTION:https://nfa.kspo.or.kr/beforeReserve.kspo\n여는 날은 바
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hyrox-hong-kong-day-20270107@workout.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270111
+SUMMARY:하이록스 홍콩
+DESCRIPTION:https://hyroxsouthkorea.com/event/hyrox-hong-kong/\n날짜는
+  바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:crossfit-open-open-20270108@workout.gadeul
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270108
@@ -44,6 +54,16 @@ DESCRIPTION:https://www.armwrestling.or.kr/competition\n날짜는 바뀔
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hyrox-osaka-day-20270121@workout.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270126
+SUMMARY:하이록스 오사카
+DESCRIPTION:https://hyroxsouthkorea.com/event/hyrox-osaka/\n날짜는 바
+ 뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:kott-seoul-day-20270123@workout.gadeul
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270123
@@ -51,6 +71,36 @@ DTEND;VALUE=DATE:20270124
 SUMMARY:킹 오브 더 테이블 서울
 DESCRIPTION:https://www.armwrestling.or.kr/competition\n날짜는 바뀔 
  수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:far-east-throwdown-close-20270124@workout.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART:20270124T020000Z
+DTEND:20270124T023000Z
+SUMMARY:접수 마감: Far East Throwdown
+DESCRIPTION:https://fareastthrowdown.com/\n날짜는 바뀔 수 있어요
+ . 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hyrox-singapore-open-20270128@workout.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART:20270128T100000Z
+DTEND:20270128T103000Z
+SUMMARY:접수 시작: 하이록스 싱가포르
+DESCRIPTION:https://hyroxsouthkorea.com/event/hyrox-singapore/\n날짜는
+  바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hyrox-bangkok-day-20270211@workout.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270215
+SUMMARY:하이록스 방콕
+DESCRIPTION:https://hyroxsouthkorea.com/event/hyrox-bangkok/\n날짜는 
+ 바뀔 수 있어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -71,6 +121,36 @@ DTEND;VALUE=DATE:20270310
 SUMMARY:크로스핏 오픈
 DESCRIPTION:https://games.crossfit.com/open\n날짜는 바뀔 수 있어
  요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hyrox-shanghai-day-20270226@workout.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270301
+SUMMARY:하이록스 상하이
+DESCRIPTION:https://hyroxsouthkorea.com/event/hyrox-shanghai/\n날짜는 
+ 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hyrox-hanoi-day-20270306@workout.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270308
+SUMMARY:하이록스 하노이
+DESCRIPTION:https://hyroxsouthkorea.com/event/hyrox-hanoi/\n날짜는 바
+ 뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hyrox-taipei-day-20270312@workout.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:하이록스 타이베이
+DESCRIPTION:https://hyroxsouthkorea.com/event/hyrox-taipei/\n날짜는 
+ 바뀔 수 있어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -111,6 +191,16 @@ DTEND;VALUE=DATE:20270411
 SUMMARY:몬스터짐 NPC 리저널
 DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
  n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hyrox-nagoya-day-20270416@workout.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270419
+SUMMARY:하이록스 나고야
+DESCRIPTION:https://hyroxsouthkorea.com/event/hyrox-nagoya/\n날짜는 
+ 바뀔 수 있어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -165,6 +255,26 @@ DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:agp-pro-day-20270501@workout.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:AGP 코리아 프로 오픈
+DESCRIPTION:https://ifbbprokorea.com/schedule/ifbb-pro/\n날짜는 바뀔
+  수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:far-east-throwdown-day-20270507@workout.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270510
+SUMMARY:Far East Throwdown
+DESCRIPTION:https://fareastthrowdown.com/\n날짜는 바뀔 수 있어요
+ . 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:monsterzym-regional-day-20270508@workout.gadeul
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270508
@@ -182,6 +292,16 @@ DTEND;VALUE=DATE:20270517
 SUMMARY:하이록스 인천
 DESCRIPTION:https://hyroxsouthkorea.com/event/hyrox-incheon/\n날짜는 
  바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hyrox-singapore-day-20270514@workout.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270517
+SUMMARY:하이록스 싱가포르
+DESCRIPTION:https://hyroxsouthkorea.com/event/hyrox-singapore/\n날짜는
+  바뀔 수 있어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -235,6 +355,27 @@ DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hyrox-worlds-day-20270610@workout.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270614
+SUMMARY:하이록스 월드챔피언십
+DESCRIPTION:https://hyroxsouthkorea.com/event/puma-hyrox-world-championsh
+ ips-hong-kong/\n날짜는 바뀔 수 있어요. 공식 안내를 확인
+ 하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:monsterzym-qualifier-day-20270612@workout.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:몬스터짐 프로 퀄리파이어
+DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:monsterzym-pro-day-20270613@workout.gadeul
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270613
@@ -242,6 +383,16 @@ DTEND;VALUE=DATE:20270614
 SUMMARY:몬스터짐 프로 오픈
 DESCRIPTION:https://www.ifbbpro.com/schedule/\n날짜는 바뀔 수 있
  어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:monsterzym-qualifier-day-20270613@workout.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:몬스터짐 프로 퀄리파이어
+DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -292,6 +443,16 @@ DTEND;VALUE=DATE:20270711
 SUMMARY:몬스터짐 NPC 리저널
 DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
  n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:agp-pro-day-20270711@workout.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:AGP 코리아 프로 오픈
+DESCRIPTION:https://ifbbprokorea.com/schedule/ifbb-pro/\n날짜는 바뀔
+  수 있어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -375,6 +536,16 @@ DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:agp-pro-day-20270919@workout.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:AGP 코리아 프로 오픈
+DESCRIPTION:https://ifbbprokorea.com/schedule/ifbb-pro/\n날짜는 바뀔
+  수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ao-korea-day-20270924@workout.gadeul
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270924
@@ -382,6 +553,16 @@ DTEND;VALUE=DATE:20270926
 SUMMARY:아마추어 올림피아 코리아
 DESCRIPTION:https://ifbbprokorea.com/schedule/aokorea/\n날짜는 바뀔 
  수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:agp-pro-day-20270925@workout.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+SUMMARY:AGP 코리아 프로 오픈
+DESCRIPTION:https://ifbbprokorea.com/schedule/ifbb-pro/\n날짜는 바뀔
+  수 있어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -490,6 +671,16 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20271106
 DTEND;VALUE=DATE:20271107
 SUMMARY:몬스터짐 NPC 리저널
+DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:monsterzym-qualifier-day-20271106@workout.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:몬스터짐 프로 퀄리파이어
 DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
  n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT

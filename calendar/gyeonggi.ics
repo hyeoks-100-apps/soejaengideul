@@ -74,6 +74,16 @@ DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:agp-pro-day-20270501@workout.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:AGP 코리아 프로 오픈
+DESCRIPTION:https://ifbbprokorea.com/schedule/ifbb-pro/\n날짜는 바뀔
+  수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:monsterzym-regional-day-20270508@workout.gadeul
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270508
@@ -184,6 +194,16 @@ DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:agp-pro-day-20270711@workout.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:AGP 코리아 프로 오픈
+DESCRIPTION:https://ifbbprokorea.com/schedule/ifbb-pro/\n날짜는 바뀔
+  수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:monsterzym-regional-day-20270724@workout.gadeul
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270724
@@ -241,6 +261,26 @@ DTEND;VALUE=DATE:20270920
 SUMMARY:NPC 리저널 (AGP)
 DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
  어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:agp-pro-day-20270919@workout.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:AGP 코리아 프로 오픈
+DESCRIPTION:https://ifbbprokorea.com/schedule/ifbb-pro/\n날짜는 바뀔
+  수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:agp-pro-day-20270925@workout.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+SUMMARY:AGP 코리아 프로 오픈
+DESCRIPTION:https://ifbbprokorea.com/schedule/ifbb-pro/\n날짜는 바뀔
+  수 있어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

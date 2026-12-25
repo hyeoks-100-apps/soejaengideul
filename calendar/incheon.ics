@@ -14,6 +14,26 @@ DESCRIPTION:https://hyroxsouthkorea.com/event/hyrox-incheon/\n날짜는
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:monsterzym-qualifier-day-20270612@workout.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:몬스터짐 프로 퀄리파이어
+DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:monsterzym-qualifier-day-20270613@workout.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:몬스터짐 프로 퀄리파이어
+DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:monsterzym-pro-day-20270613@workout.gadeul
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270613
@@ -71,6 +91,16 @@ DTEND;VALUE=DATE:20271024
 SUMMARY:몬스터짐 프로 오픈
 DESCRIPTION:https://www.ifbbpro.com/schedule/\n날짜는 바뀔 수 있
  어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:monsterzym-qualifier-day-20271106@workout.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:몬스터짐 프로 퀄리파이어
+DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

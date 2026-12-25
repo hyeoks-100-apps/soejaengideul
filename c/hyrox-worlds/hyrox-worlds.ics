@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:하이록스 월드챔피언십
+BEGIN:VEVENT
+UID:hyrox-worlds-day-20270610@workout.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270614
+SUMMARY:하이록스 월드챔피언십
+DESCRIPTION:https://hyroxsouthkorea.com/event/puma-hyrox-world-championsh
+ ips-hong-kong/\n날짜는 바뀔 수 있어요. 공식 안내를 확인
+ 하세요.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:하이록스 월드챔피언십
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
