@@ -12,6 +12,11 @@ SUMMARY:접수 마감: AGP 내추럴 프로 퀄리파이어
 DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
  어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 마감: AGP 내추럴 프로 퀄리파이어
+TRIGGER:-PT14H
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:agp-natural-pro-day-20270627@workout.gadeul
@@ -22,6 +27,11 @@ SUMMARY:AGP 내추럴 프로 퀄리파이어
 DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
  어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AGP 내추럴 프로 퀄리파이어
+TRIGGER:-PT14H
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:agp-natural-pro-close-20271024@workout.gadeul
@@ -32,6 +42,11 @@ SUMMARY:접수 마감: AGP 내추럴 프로 퀄리파이어
 DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
  어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 마감: AGP 내추럴 프로 퀄리파이어
+TRIGGER:-PT14H
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:agp-natural-pro-day-20271031@workout.gadeul
@@ -42,5 +57,10 @@ SUMMARY:AGP 내추럴 프로 퀄리파이어
 DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
  어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AGP 내추럴 프로 퀄리파이어
+TRIGGER:-PT14H
+END:VALARM
 END:VEVENT
 END:VCALENDAR

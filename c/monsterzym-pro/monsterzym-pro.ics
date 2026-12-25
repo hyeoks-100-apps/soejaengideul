@@ -12,6 +12,11 @@ SUMMARY:몬스터짐 프로 오픈
 DESCRIPTION:https://www.ifbbpro.com/schedule/\n날짜는 바뀔 수 있
  어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:몬스터짐 프로 오픈
+TRIGGER:-PT14H
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:monsterzym-pro-day-20270911@workout.gadeul
@@ -22,6 +27,11 @@ SUMMARY:몬스터짐 프로 오픈
 DESCRIPTION:https://www.ifbbpro.com/schedule/\n날짜는 바뀔 수 있
  어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:몬스터짐 프로 오픈
+TRIGGER:-PT14H
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:monsterzym-pro-day-20271009@workout.gadeul
@@ -32,6 +42,11 @@ SUMMARY:몬스터짐 프로 오픈
 DESCRIPTION:https://www.ifbbpro.com/schedule/\n날짜는 바뀔 수 있
  어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:몬스터짐 프로 오픈
+TRIGGER:-PT14H
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:monsterzym-pro-day-20271023@workout.gadeul
@@ -42,5 +57,10 @@ SUMMARY:몬스터짐 프로 오픈
 DESCRIPTION:https://www.ifbbpro.com/schedule/\n날짜는 바뀔 수 있
  어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:몬스터짐 프로 오픈
+TRIGGER:-PT14H
+END:VALARM
 END:VEVENT
 END:VCALENDAR
