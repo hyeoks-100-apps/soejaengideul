@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Mr. 제주 챔피언스
+BEGIN:VEVENT
+UID:mr-jeju-look-2028@workout.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20280305
+DTEND;VALUE=DATE:20280306
+SUMMARY:미스터제주 새 날짜 나왔는지 보기
+DESCRIPTION:지난번에는 2024.5.4에 열렸어요.\nhttps://www.bodybu
+ ilding.or.kr/contest_city/?idx=171647363&bmode=view\n정리한 쪽: http
+ s://soejaengideul.com/c/mr-jeju/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:미스터제주 새 날짜 나왔는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

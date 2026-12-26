@@ -4,14 +4,20 @@ PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
 X-WR-CALNAME:AGP 내추럴 프로 퀄리파이어
 BEGIN:VEVENT
-UID:agp-natural-pro-close-20270620@workout.gadeul
+UID:agp-natural-pro-close-20270517@workout.gadeul
 DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20270620
-DTEND;VALUE=DATE:20270621
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
 SUMMARY:접수 마감: AGP 내추럴 프로 퀄리파이어
 DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://soejae
+ ngideul.com/c/agp-natural-pro/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 마감: AGP 내추럴 프로 퀄리파이어
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:접수 마감: AGP 내추럴 프로 퀄리파이어
@@ -25,8 +31,14 @@ DTSTART;VALUE=DATE:20270627
 DTEND;VALUE=DATE:20270628
 SUMMARY:AGP 내추럴 프로 퀄리파이어
 DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://soejae
+ ngideul.com/c/agp-natural-pro/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AGP 내추럴 프로 퀄리파이어
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:AGP 내추럴 프로 퀄리파이어
@@ -34,14 +46,20 @@ TRIGGER:-PT14H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:agp-natural-pro-close-20271024@workout.gadeul
+UID:agp-natural-pro-close-20271018@workout.gadeul
 DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20271024
-DTEND;VALUE=DATE:20271025
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
 SUMMARY:접수 마감: AGP 내추럴 프로 퀄리파이어
 DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://soejae
+ ngideul.com/c/agp-natural-pro/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 마감: AGP 내추럴 프로 퀄리파이어
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:접수 마감: AGP 내추럴 프로 퀄리파이어
@@ -55,8 +73,14 @@ DTSTART;VALUE=DATE:20271031
 DTEND;VALUE=DATE:20271101
 SUMMARY:AGP 내추럴 프로 퀄리파이어
 DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://soejae
+ ngideul.com/c/agp-natural-pro/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AGP 내추럴 프로 퀄리파이어
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:AGP 내추럴 프로 퀄리파이어

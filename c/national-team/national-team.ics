@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:보디빌딩 국가대표 선발전
+BEGIN:VEVENT
+UID:national-team-look-2027@workout.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:보디빌딩 국가대표 선발전 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2025.7.4에 접수를 시작했어요.\nhttps
+ ://www.bodybuilding.or.kr/contest_kr/?idx=172418832&bmode=view\n정리
+ 한 쪽: https://soejaengideul.com/c/national-team/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:보디빌딩 국가대표 선발전 접수 열렸는지 보
+ 기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:FIKO 도핑테스트 대회
+BEGIN:VEVENT
+UID:fiko-look-2027@workout.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+SUMMARY:피코 대회 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.10.18에 접수를 마감했어요.\nhtt
+ ps://www.bodybuilding.or.kr/contest_city/?idx=174977859&bmode=view\n정
+ 리한 쪽: https://soejaengideul.com/c/fiko/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:피코 대회 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270126
 SUMMARY:하이록스 오사카
 DESCRIPTION:https://hyroxsouthkorea.com/event/hyrox-osaka/\n날짜는 바
- 뀔 수 있어요. 공식 안내를 확인하세요.
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://soejaengideul.com/c/hyrox-osaka/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:하이록스 오사카
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:하이록스 오사카

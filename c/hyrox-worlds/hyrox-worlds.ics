@@ -11,8 +11,13 @@ DTEND;VALUE=DATE:20270614
 SUMMARY:하이록스 월드챔피언십
 DESCRIPTION:https://hyroxsouthkorea.com/event/puma-hyrox-world-championsh
  ips-hong-kong/\n날짜는 바뀔 수 있어요. 공식 안내를 확인
- 하세요.
+ 하세요.\n정리한 쪽: https://soejaengideul.com/c/hyrox-worlds/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:하이록스 월드챔피언십
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:하이록스 월드챔피언십

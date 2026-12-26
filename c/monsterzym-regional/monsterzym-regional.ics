@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:몬스터짐 NPC 리저널
 DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
- n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://soejaengideul.com/c/monsterzym-regional/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:몬스터짐 NPC 리저널
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:몬스터짐 NPC 리저널
@@ -25,8 +31,14 @@ DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:몬스터짐 NPC 리저널
 DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
- n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://soejaengideul.com/c/monsterzym-regional/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:몬스터짐 NPC 리저널
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:몬스터짐 NPC 리저널
@@ -40,8 +52,14 @@ DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:몬스터짐 NPC 리저널
 DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
- n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://soejaengideul.com/c/monsterzym-regional/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:몬스터짐 NPC 리저널
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:몬스터짐 NPC 리저널
@@ -55,8 +73,14 @@ DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:몬스터짐 NPC 리저널
 DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
- n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://soejaengideul.com/c/monsterzym-regional/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:몬스터짐 NPC 리저널
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:몬스터짐 NPC 리저널
@@ -70,8 +94,14 @@ DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:몬스터짐 NPC 리저널
 DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
- n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://soejaengideul.com/c/monsterzym-regional/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:몬스터짐 NPC 리저널
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:몬스터짐 NPC 리저널
@@ -85,8 +115,14 @@ DTSTART;VALUE=DATE:20270710
 DTEND;VALUE=DATE:20270711
 SUMMARY:몬스터짐 NPC 리저널
 DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
- n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://soejaengideul.com/c/monsterzym-regional/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:몬스터짐 NPC 리저널
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:몬스터짐 NPC 리저널
@@ -100,8 +136,14 @@ DTSTART;VALUE=DATE:20270724
 DTEND;VALUE=DATE:20270725
 SUMMARY:몬스터짐 NPC 리저널
 DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
- n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://soejaengideul.com/c/monsterzym-regional/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:몬스터짐 NPC 리저널
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:몬스터짐 NPC 리저널
@@ -115,8 +157,14 @@ DTSTART;VALUE=DATE:20270814
 DTEND;VALUE=DATE:20270815
 SUMMARY:몬스터짐 NPC 리저널
 DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
- n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://soejaengideul.com/c/monsterzym-regional/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:몬스터짐 NPC 리저널
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:몬스터짐 NPC 리저널
@@ -130,8 +178,14 @@ DTSTART;VALUE=DATE:20270828
 DTEND;VALUE=DATE:20270829
 SUMMARY:몬스터짐 NPC 리저널
 DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
- n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://soejaengideul.com/c/monsterzym-regional/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:몬스터짐 NPC 리저널
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:몬스터짐 NPC 리저널
@@ -145,8 +199,14 @@ DTSTART;VALUE=DATE:20270911
 DTEND;VALUE=DATE:20270912
 SUMMARY:몬스터짐 NPC 리저널
 DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
- n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://soejaengideul.com/c/monsterzym-regional/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:몬스터짐 NPC 리저널
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:몬스터짐 NPC 리저널
@@ -160,8 +220,14 @@ DTSTART;VALUE=DATE:20271009
 DTEND;VALUE=DATE:20271010
 SUMMARY:몬스터짐 NPC 리저널
 DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
- n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://soejaengideul.com/c/monsterzym-regional/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:몬스터짐 NPC 리저널
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:몬스터짐 NPC 리저널
@@ -175,8 +241,14 @@ DTSTART;VALUE=DATE:20271023
 DTEND;VALUE=DATE:20271024
 SUMMARY:몬스터짐 NPC 리저널
 DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
- n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://soejaengideul.com/c/monsterzym-regional/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:몬스터짐 NPC 리저널
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:몬스터짐 NPC 리저널
@@ -190,8 +262,14 @@ DTSTART;VALUE=DATE:20271106
 DTEND;VALUE=DATE:20271107
 SUMMARY:몬스터짐 NPC 리저널
 DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
- n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://soejaengideul.com/c/monsterzym-regional/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:몬스터짐 NPC 리저널
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:몬스터짐 NPC 리저널
@@ -205,8 +283,14 @@ DTSTART;VALUE=DATE:20271120
 DTEND;VALUE=DATE:20271121
 SUMMARY:몬스터짐 NPC 리저널
 DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
- n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://soejaengideul.com/c/monsterzym-regional/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:몬스터짐 NPC 리저널
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:몬스터짐 NPC 리저널

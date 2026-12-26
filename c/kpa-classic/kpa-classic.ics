@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:KPA 파워리프팅 클래식
+BEGIN:VEVENT
+UID:kpa-classic-look-2027@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:파워리프팅 클래식 새 날짜 나왔는지 보기
+DESCRIPTION:지난번에는 2026.6.28에 열렸어요.\nhttps://www.openp
+ owerlifting.org/mlist/kpa\n정리한 쪽: https://soejaengideul.com/c/kp
+ a-classic/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:파워리프팅 클래식 새 날짜 나왔는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

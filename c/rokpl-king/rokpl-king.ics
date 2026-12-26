@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:ROKPL 리턴 오브 더 킹
 DESCRIPTION:https://rokpl.com/events\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://soejaengideul.com
+ /c/rokpl-king/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ROKPL 리턴 오브 더 킹
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:ROKPL 리턴 오브 더 킹

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Mr. & Ms. 세종 선발대회
+BEGIN:VEVENT
+UID:mr-sejong-look-2027@workout.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:미스터 세종 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.3.30에 접수를 마감했어요.\nhttp
+ s://www.bodybuilding.or.kr/contest_city/?idx=169588130&bmode=view\n정
+ 리한 쪽: https://soejaengideul.com/c/mr-sejong/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:미스터 세종 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

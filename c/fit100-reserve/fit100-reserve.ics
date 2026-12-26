@@ -20,7 +20,8 @@ DTEND;TZID=Asia/Seoul:20270101T133000
 RRULE:FREQ=MONTHLY;BYMONTHDAY=1,16
 SUMMARY:접수 시작: 국민체력100 체력인증
 DESCRIPTION:https://nfa.kspo.or.kr/beforeReserve.kspo\n여는 날은 바
- 뀔 수 있어요. 공식 안내를 확인하세요.
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://soejaengideul.com/c/fit100-reserve/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

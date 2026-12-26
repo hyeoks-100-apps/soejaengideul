@@ -5,102 +5,112 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:쇠쟁이들 인천 피트니스 대회
 BEGIN:VEVENT
 UID:hyrox-incheon-day-20270513@workout.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270517
 SUMMARY:하이록스 인천
 DESCRIPTION:https://hyroxsouthkorea.com/event/hyrox-incheon/\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://soejaengideul.com/c/hyrox-incheon/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:monsterzym-qualifier-day-20270612@workout.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270613
 SUMMARY:몬스터짐 프로 퀄리파이어
 DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
- n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://soejaengideul.com/c/monsterzym-qualifier/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:monsterzym-qualifier-day-20270613@workout.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270613
 DTEND;VALUE=DATE:20270614
 SUMMARY:몬스터짐 프로 퀄리파이어
 DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
- n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://soejaengideul.com/c/monsterzym-qualifier/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:monsterzym-pro-day-20270613@workout.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270613
 DTEND;VALUE=DATE:20270614
 SUMMARY:몬스터짐 프로 오픈
 DESCRIPTION:https://www.ifbbpro.com/schedule/\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://soejae
+ ngideul.com/c/monsterzym-pro/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:monsterzym-pro-day-20270911@workout.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270911
 DTEND;VALUE=DATE:20270912
 SUMMARY:몬스터짐 프로 오픈
 DESCRIPTION:https://www.ifbbpro.com/schedule/\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://soejae
+ ngideul.com/c/monsterzym-pro/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ao-korea-close-20270918@workout.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270918
 DTEND;VALUE=DATE:20270919
 SUMMARY:접수 마감: 아마추어 올림피아 코리아
 DESCRIPTION:https://ifbbprokorea.com/schedule/aokorea/\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /soejaengideul.com/c/ao-korea/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ao-korea-day-20270924@workout.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270924
 DTEND;VALUE=DATE:20270926
 SUMMARY:아마추어 올림피아 코리아
 DESCRIPTION:https://ifbbprokorea.com/schedule/aokorea/\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /soejaengideul.com/c/ao-korea/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:monsterzym-pro-day-20271009@workout.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20271009
 DTEND;VALUE=DATE:20271010
 SUMMARY:몬스터짐 프로 오픈
 DESCRIPTION:https://www.ifbbpro.com/schedule/\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://soejae
+ ngideul.com/c/monsterzym-pro/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:monsterzym-pro-day-20271023@workout.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20271023
 DTEND;VALUE=DATE:20271024
 SUMMARY:몬스터짐 프로 오픈
 DESCRIPTION:https://www.ifbbpro.com/schedule/\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://soejae
+ ngideul.com/c/monsterzym-pro/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:monsterzym-qualifier-day-20271106@workout.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20271106
 DTEND;VALUE=DATE:20271107
 SUMMARY:몬스터짐 프로 퀄리파이어
 DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
- n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://soejaengideul.com/c/monsterzym-qualifier/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

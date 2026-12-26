@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:ROKPL 하트브레이커스
 DESCRIPTION:https://rokpl.com/events\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://soejaengideul.com
+ /c/rokpl-heartbreakers/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ROKPL 하트브레이커스
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:ROKPL 하트브레이커스

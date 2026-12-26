@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:대한역도연맹회장배 생활체육역도
+BEGIN:VEVENT
+UID:weightlifting-cup-look-2027@workout.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:연맹회장배 역도 새 날짜 나왔는지 보기
+DESCRIPTION:지난번에는 2026.5.12에 열렸어요.\nhttps://result.sp
+ orts.or.kr/WE/INF202.do?classCd=15&toCd=WL73&regYear=2026\n정리한 쪽
+ : https://soejaengideul.com/c/weightlifting-cup/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:연맹회장배 역도 새 날짜 나왔는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

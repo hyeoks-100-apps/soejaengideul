@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:서울 강철체력왕 선발대회
+BEGIN:VEVENT
+UID:seoul-fitness-king-look-2027@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:서울 강철체력왕 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.12.10에 접수를 마감했어요.\nhtt
+ ps://news.seoul.go.kr/welfare/?p=584931\n정리한 쪽: https://soejaeng
+ ideul.com/c/seoul-fitness-king/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:서울 강철체력왕 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Mr. 충남 선발대회
+BEGIN:VEVENT
+UID:mr-chungnam-look-2027@workout.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:미스터 충남 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.5.31에 접수를 마감했어요.\nhttp
+ s://www.bodybuilding.or.kr/contest_city/?idx=170846514&bmode=view\n정
+ 리한 쪽: https://soejaengideul.com/c/mr-chungnam/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:미스터 충남 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

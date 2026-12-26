@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:전국 유니버시티 퍼스트
+BEGIN:VEVENT
+UID:univ-first-look-2027@workout.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:전국 유니버시티 퍼스트 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2025.4.28에 접수를 마감했어요.\nhttp
+ s://www.kubff.com/product/detail.html?product_no=23\n정리한 쪽: http
+ s://soejaengideul.com/c/univ-first/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:전국 유니버시티 퍼스트 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

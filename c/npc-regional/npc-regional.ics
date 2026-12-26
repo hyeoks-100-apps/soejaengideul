@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:접수 마감: NPC 리저널 (AGP)
 DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://soejae
+ ngideul.com/c/npc-regional/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 마감: NPC 리저널 (AGP)
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:접수 마감: NPC 리저널 (AGP)
@@ -25,8 +31,14 @@ DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:NPC 리저널 (AGP)
 DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://soejae
+ ngideul.com/c/npc-regional/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NPC 리저널 (AGP)
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:NPC 리저널 (AGP)
@@ -40,8 +52,14 @@ DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:접수 마감: NPC 리저널 (AGP)
 DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://soejae
+ ngideul.com/c/npc-regional/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 마감: NPC 리저널 (AGP)
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:접수 마감: NPC 리저널 (AGP)
@@ -55,8 +73,14 @@ DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:NPC 리저널 (AGP)
 DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://soejae
+ ngideul.com/c/npc-regional/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NPC 리저널 (AGP)
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:NPC 리저널 (AGP)
@@ -70,8 +94,14 @@ DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:접수 마감: NPC 리저널 (AGP)
 DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://soejae
+ ngideul.com/c/npc-regional/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 마감: NPC 리저널 (AGP)
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:접수 마감: NPC 리저널 (AGP)
@@ -85,8 +115,14 @@ DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 SUMMARY:NPC 리저널 (AGP)
 DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://soejae
+ ngideul.com/c/npc-regional/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NPC 리저널 (AGP)
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:NPC 리저널 (AGP)
@@ -100,8 +136,14 @@ DTSTART;VALUE=DATE:20270620
 DTEND;VALUE=DATE:20270621
 SUMMARY:접수 마감: NPC 리저널 (AGP)
 DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://soejae
+ ngideul.com/c/npc-regional/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 마감: NPC 리저널 (AGP)
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:접수 마감: NPC 리저널 (AGP)
@@ -115,8 +157,14 @@ DTSTART;VALUE=DATE:20270627
 DTEND;VALUE=DATE:20270628
 SUMMARY:NPC 리저널 (AGP)
 DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://soejae
+ ngideul.com/c/npc-regional/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NPC 리저널 (AGP)
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:NPC 리저널 (AGP)
@@ -130,8 +178,14 @@ DTSTART;VALUE=DATE:20270912
 DTEND;VALUE=DATE:20270913
 SUMMARY:접수 마감: NPC 리저널 (AGP)
 DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://soejae
+ ngideul.com/c/npc-regional/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 마감: NPC 리저널 (AGP)
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:접수 마감: NPC 리저널 (AGP)
@@ -145,8 +199,14 @@ DTSTART;VALUE=DATE:20270919
 DTEND;VALUE=DATE:20270920
 SUMMARY:NPC 리저널 (AGP)
 DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://soejae
+ ngideul.com/c/npc-regional/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NPC 리저널 (AGP)
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:NPC 리저널 (AGP)
@@ -160,8 +220,14 @@ DTSTART;VALUE=DATE:20271010
 DTEND;VALUE=DATE:20271011
 SUMMARY:접수 마감: NPC 리저널 (AGP)
 DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://soejae
+ ngideul.com/c/npc-regional/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 마감: NPC 리저널 (AGP)
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:접수 마감: NPC 리저널 (AGP)
@@ -175,8 +241,14 @@ DTSTART;VALUE=DATE:20271017
 DTEND;VALUE=DATE:20271018
 SUMMARY:NPC 리저널 (AGP)
 DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://soejae
+ ngideul.com/c/npc-regional/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NPC 리저널 (AGP)
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:NPC 리저널 (AGP)
@@ -190,8 +262,14 @@ DTSTART;VALUE=DATE:20271024
 DTEND;VALUE=DATE:20271025
 SUMMARY:접수 마감: NPC 리저널 (AGP)
 DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://soejae
+ ngideul.com/c/npc-regional/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 마감: NPC 리저널 (AGP)
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:접수 마감: NPC 리저널 (AGP)
@@ -205,8 +283,14 @@ DTSTART;VALUE=DATE:20271031
 DTEND;VALUE=DATE:20271101
 SUMMARY:NPC 리저널 (AGP)
 DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://soejae
+ ngideul.com/c/npc-regional/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NPC 리저널 (AGP)
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:NPC 리저널 (AGP)

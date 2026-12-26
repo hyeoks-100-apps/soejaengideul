@@ -1,0 +1,260 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:쇠쟁이들 처음 나가는 보디빌딩 · 체력 대회 
+ 고르기
+BEGIN:VEVENT
+UID:crossfit-open-open-20270108@workout.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:접수 시작: 크로스핏 오픈
+DESCRIPTION:https://games.crossfit.com/open\n날짜는 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://soejaengi
+ deul.com/c/crossfit-open/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kott-seoul-close-20270118@workout.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:접수 마감: 킹 오브 더 테이블 서울
+DESCRIPTION:https://www.armwrestling.or.kr/competition\n날짜는 바뀔 
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /soejaengideul.com/c/kott-seoul/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kott-seoul-day-20270123@workout.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:킹 오브 더 테이블 서울
+DESCRIPTION:https://www.armwrestling.or.kr/competition\n날짜는 바뀔 
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /soejaengideul.com/c/kott-seoul/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:far-east-throwdown-close-20270124@workout.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270124T020000Z
+DTEND:20270124T023000Z
+SUMMARY:접수 마감: Far East Throwdown
+DESCRIPTION:https://fareastthrowdown.com/\n날짜는 바뀔 수 있어요
+ . 공식 안내를 확인하세요.\n정리한 쪽: https://soejaengideu
+ l.com/c/far-east-throwdown/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rokpl-heartbreakers-day-20270213@workout.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:ROKPL 하트브레이커스
+DESCRIPTION:https://rokpl.com/events\n날짜는 바뀔 수 있어요. 공
+ 식 안내를 확인하세요.\n정리한 쪽: https://soejaengideul.com
+ /c/rokpl-heartbreakers/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:crossfit-open-day-20270218@workout.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270310
+SUMMARY:크로스핏 오픈
+DESCRIPTION:https://games.crossfit.com/open\n날짜는 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://soejaengi
+ deul.com/c/crossfit-open/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rokpl-king-day-20270327@workout.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:ROKPL 리턴 오브 더 킹
+DESCRIPTION:https://rokpl.com/events\n날짜는 바뀔 수 있어요. 공
+ 식 안내를 확인하세요.\n정리한 쪽: https://soejaengideul.com
+ /c/rokpl-king/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:npc-regional-close-20270410@workout.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:접수 마감: NPC 리저널 (AGP)
+DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://soejae
+ ngideul.com/c/npc-regional/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:npc-regional-day-20270417@workout.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:NPC 리저널 (AGP)
+DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://soejae
+ ngideul.com/c/npc-regional/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:npc-regional-close-20270423@workout.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:접수 마감: NPC 리저널 (AGP)
+DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://soejae
+ ngideul.com/c/npc-regional/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:npc-regional-day-20270501@workout.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:NPC 리저널 (AGP)
+DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://soejae
+ ngideul.com/c/npc-regional/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:far-east-throwdown-day-20270507@workout.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270510
+SUMMARY:Far East Throwdown
+DESCRIPTION:https://fareastthrowdown.com/\n날짜는 바뀔 수 있어요
+ . 공식 안내를 확인하세요.\n정리한 쪽: https://soejaengideu
+ l.com/c/far-east-throwdown/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hyrox-incheon-day-20270513@workout.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270517
+SUMMARY:하이록스 인천
+DESCRIPTION:https://hyroxsouthkorea.com/event/hyrox-incheon/\n날짜는 
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://soejaengideul.com/c/hyrox-incheon/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:npc-regional-close-20270523@workout.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:접수 마감: NPC 리저널 (AGP)
+DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://soejae
+ ngideul.com/c/npc-regional/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:npc-regional-day-20270530@workout.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:NPC 리저널 (AGP)
+DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://soejae
+ ngideul.com/c/npc-regional/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:npc-regional-close-20270620@workout.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:접수 마감: NPC 리저널 (AGP)
+DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://soejae
+ ngideul.com/c/npc-regional/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:npc-regional-day-20270627@workout.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:NPC 리저널 (AGP)
+DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://soejae
+ ngideul.com/c/npc-regional/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:npc-regional-close-20270912@workout.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:접수 마감: NPC 리저널 (AGP)
+DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://soejae
+ ngideul.com/c/npc-regional/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:npc-regional-day-20270919@workout.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:NPC 리저널 (AGP)
+DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://soejae
+ ngideul.com/c/npc-regional/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:npc-regional-close-20271010@workout.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:접수 마감: NPC 리저널 (AGP)
+DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://soejae
+ ngideul.com/c/npc-regional/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:npc-regional-day-20271017@workout.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271018
+SUMMARY:NPC 리저널 (AGP)
+DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://soejae
+ ngideul.com/c/npc-regional/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:npc-regional-close-20271024@workout.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY:접수 마감: NPC 리저널 (AGP)
+DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://soejae
+ ngideul.com/c/npc-regional/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:npc-regional-day-20271031@workout.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:NPC 리저널 (AGP)
+DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://soejae
+ ngideul.com/c/npc-regional/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

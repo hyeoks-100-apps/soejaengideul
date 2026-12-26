@@ -6,113 +6,123 @@ X-WR-CALNAME:쇠쟁이들 하이록스 대회 일정\, 인천과 아시
  아
 BEGIN:VEVENT
 UID:hyrox-hong-kong-day-20270107@workout.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270111
 SUMMARY:하이록스 홍콩
 DESCRIPTION:https://hyroxsouthkorea.com/event/hyrox-hong-kong/\n날짜는
-  바뀔 수 있어요. 공식 안내를 확인하세요.
+  바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽:
+  https://soejaengideul.com/c/hyrox-hong-kong/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hyrox-osaka-day-20270121@workout.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270126
 SUMMARY:하이록스 오사카
 DESCRIPTION:https://hyroxsouthkorea.com/event/hyrox-osaka/\n날짜는 바
- 뀔 수 있어요. 공식 안내를 확인하세요.
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://soejaengideul.com/c/hyrox-osaka/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hyrox-singapore-open-20270128@workout.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART:20270128T100000Z
 DTEND:20270128T103000Z
 SUMMARY:접수 시작: 하이록스 싱가포르
 DESCRIPTION:https://hyroxsouthkorea.com/event/hyrox-singapore/\n날짜는
-  바뀔 수 있어요. 공식 안내를 확인하세요.
+  바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽:
+  https://soejaengideul.com/c/hyrox-singapore/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hyrox-bangkok-day-20270211@workout.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270215
 SUMMARY:하이록스 방콕
 DESCRIPTION:https://hyroxsouthkorea.com/event/hyrox-bangkok/\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://soejaengideul.com/c/hyrox-bangkok/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hyrox-shanghai-day-20270226@workout.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270301
 SUMMARY:하이록스 상하이
 DESCRIPTION:https://hyroxsouthkorea.com/event/hyrox-shanghai/\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://soejaengideul.com/c/hyrox-shanghai/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hyrox-hanoi-day-20270306@workout.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270308
 SUMMARY:하이록스 하노이
 DESCRIPTION:https://hyroxsouthkorea.com/event/hyrox-hanoi/\n날짜는 바
- 뀔 수 있어요. 공식 안내를 확인하세요.
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://soejaengideul.com/c/hyrox-hanoi/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hyrox-taipei-day-20270312@workout.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270315
 SUMMARY:하이록스 타이베이
 DESCRIPTION:https://hyroxsouthkorea.com/event/hyrox-taipei/\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://soejaengideul.com/c/hyrox-taipei/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hyrox-nagoya-day-20270416@workout.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270419
 SUMMARY:하이록스 나고야
 DESCRIPTION:https://hyroxsouthkorea.com/event/hyrox-nagoya/\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://soejaengideul.com/c/hyrox-nagoya/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hyrox-incheon-day-20270513@workout.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270517
 SUMMARY:하이록스 인천
 DESCRIPTION:https://hyroxsouthkorea.com/event/hyrox-incheon/\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://soejaengideul.com/c/hyrox-incheon/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hyrox-singapore-day-20270514@workout.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270517
 SUMMARY:하이록스 싱가포르
 DESCRIPTION:https://hyroxsouthkorea.com/event/hyrox-singapore/\n날짜는
-  바뀔 수 있어요. 공식 안내를 확인하세요.
+  바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽:
+  https://soejaengideul.com/c/hyrox-singapore/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hyrox-worlds-day-20270610@workout.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270614
 SUMMARY:하이록스 월드챔피언십
 DESCRIPTION:https://hyroxsouthkorea.com/event/puma-hyrox-world-championsh
  ips-hong-kong/\n날짜는 바뀔 수 있어요. 공식 안내를 확인
- 하세요.
+ 하세요.\n정리한 쪽: https://soejaengideul.com/c/hyrox-worlds/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

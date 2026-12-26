@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:청소년 피트니스 챌린지
+BEGIN:VEVENT
+UID:youth-fitness-look-2029@workout.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20290919
+DTEND;VALUE=DATE:20290920
+SUMMARY:청소년 피트니스 챌린지 새 날짜 나왔는지 보기
+DESCRIPTION:지난번에는 2023.11.18에 열렸어요.\nhttps://www.body
+ building.or.kr/notice/?idx=174243241&bmode=view\n정리한 쪽: https://
+ soejaengideul.com/c/youth-fitness/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:청소년 피트니스 챌린지 새 날짜 나왔는지 보
+ 기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

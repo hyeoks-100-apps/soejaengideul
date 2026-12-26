@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:대전시장배 Mr. & Ms. 대전
+BEGIN:VEVENT
+UID:mr-daejeon-look-2027@workout.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:미스터 대전 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.5.1에 접수를 마감했어요.\nhttps
+ ://www.bodybuilding.or.kr/contest_city/?idx=170313057&bmode=view\n정리
+ 한 쪽: https://soejaengideul.com/c/mr-daejeon/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:미스터 대전 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

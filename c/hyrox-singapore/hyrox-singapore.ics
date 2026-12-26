@@ -10,7 +10,8 @@ DTSTART:20270128T100000Z
 DTEND:20270128T103000Z
 SUMMARY:접수 시작: 하이록스 싱가포르
 DESCRIPTION:https://hyroxsouthkorea.com/event/hyrox-singapore/\n날짜는
-  바뀔 수 있어요. 공식 안내를 확인하세요.
+  바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽:
+  https://soejaengideul.com/c/hyrox-singapore/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -30,8 +31,14 @@ DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270517
 SUMMARY:하이록스 싱가포르
 DESCRIPTION:https://hyroxsouthkorea.com/event/hyrox-singapore/\n날짜는
-  바뀔 수 있어요. 공식 안내를 확인하세요.
+  바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽:
+  https://soejaengideul.com/c/hyrox-singapore/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:하이록스 싱가포르
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:하이록스 싱가포르

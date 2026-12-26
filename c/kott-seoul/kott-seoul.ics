@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:접수 마감: 킹 오브 더 테이블 서울
 DESCRIPTION:https://www.armwrestling.or.kr/competition\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /soejaengideul.com/c/kott-seoul/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 마감: 킹 오브 더 테이블 서울
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:접수 마감: 킹 오브 더 테이블 서울
@@ -25,8 +31,14 @@ DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:킹 오브 더 테이블 서울
 DESCRIPTION:https://www.armwrestling.or.kr/competition\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /soejaengideul.com/c/kott-seoul/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:킹 오브 더 테이블 서울
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:킹 오브 더 테이블 서울

@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:AGP 코리아 프로 오픈
 DESCRIPTION:https://ifbbprokorea.com/schedule/ifbb-pro/\n날짜는 바뀔
-  수 있어요. 공식 안내를 확인하세요.
+  수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:
+ //soejaengideul.com/c/agp-pro/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AGP 코리아 프로 오픈
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:AGP 코리아 프로 오픈
@@ -25,8 +31,14 @@ DTSTART;VALUE=DATE:20270711
 DTEND;VALUE=DATE:20270712
 SUMMARY:AGP 코리아 프로 오픈
 DESCRIPTION:https://ifbbprokorea.com/schedule/ifbb-pro/\n날짜는 바뀔
-  수 있어요. 공식 안내를 확인하세요.
+  수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:
+ //soejaengideul.com/c/agp-pro/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AGP 코리아 프로 오픈
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:AGP 코리아 프로 오픈
@@ -40,8 +52,14 @@ DTSTART;VALUE=DATE:20270919
 DTEND;VALUE=DATE:20270920
 SUMMARY:AGP 코리아 프로 오픈
 DESCRIPTION:https://ifbbprokorea.com/schedule/ifbb-pro/\n날짜는 바뀔
-  수 있어요. 공식 안내를 확인하세요.
+  수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:
+ //soejaengideul.com/c/agp-pro/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AGP 코리아 프로 오픈
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:AGP 코리아 프로 오픈
@@ -55,8 +73,14 @@ DTSTART;VALUE=DATE:20270925
 DTEND;VALUE=DATE:20270926
 SUMMARY:AGP 코리아 프로 오픈
 DESCRIPTION:https://ifbbprokorea.com/schedule/ifbb-pro/\n날짜는 바뀔
-  수 있어요. 공식 안내를 확인하세요.
+  수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:
+ //soejaengideul.com/c/agp-pro/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AGP 코리아 프로 오픈
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:AGP 코리아 프로 오픈

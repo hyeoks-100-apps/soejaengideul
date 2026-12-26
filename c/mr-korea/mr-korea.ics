@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Mr. & Ms. Korea
+BEGIN:VEVENT
+UID:mr-korea-look-2027@workout.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:미스터코리아 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.6.23에 접수를 시작했어요.\nhttp
+ s://www.bodybuilding.or.kr/contest_kr/?idx=171966111&bmode=view\n정리
+ 한 쪽: https://soejaengideul.com/c/mr-korea/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:미스터코리아 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

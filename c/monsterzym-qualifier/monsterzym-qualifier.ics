@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270613
 SUMMARY:몬스터짐 프로 퀄리파이어
 DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
- n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://soejaengideul.com/c/monsterzym-qualifier/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:몬스터짐 프로 퀄리파이어
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:몬스터짐 프로 퀄리파이어
@@ -25,8 +31,14 @@ DTSTART;VALUE=DATE:20270613
 DTEND;VALUE=DATE:20270614
 SUMMARY:몬스터짐 프로 퀄리파이어
 DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
- n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://soejaengideul.com/c/monsterzym-qualifier/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:몬스터짐 프로 퀄리파이어
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:몬스터짐 프로 퀄리파이어
@@ -40,8 +52,14 @@ DTSTART;VALUE=DATE:20271106
 DTEND;VALUE=DATE:20271107
 SUMMARY:몬스터짐 프로 퀄리파이어
 DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
- n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://soejaengideul.com/c/monsterzym-qualifier/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:몬스터짐 프로 퀄리파이어
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:몬스터짐 프로 퀄리파이어

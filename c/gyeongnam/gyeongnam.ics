@@ -4,15 +4,36 @@ PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
 X-WR-CALNAME:경남 챔피언십
 BEGIN:VEVENT
+UID:gyeongnam-look-2027@workout.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:경남 챔피언십 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.1.31에 접수를 마감했어요.\nhttp
+ s://www.bodybuilding.or.kr/contest_city/?idx=176955824&bmode=view\n정
+ 리한 쪽: https://soejaengideul.com/c/gyeongnam/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:경남 챔피언십 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:gyeongnam-day-20270424@workout.gadeul
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:경남 챔피언십
 DESCRIPTION:https://www.bodybuilding.or.kr/contest_city/?idx=176955824&bm
  ode=view\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세
- 요.
+ 요.\n정리한 쪽: https://soejaengideul.com/c/gyeongnam/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:경남 챔피언십
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:경남 챔피언십

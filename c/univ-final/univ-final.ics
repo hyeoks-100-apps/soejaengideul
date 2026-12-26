@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:전국 유니버시티 파이널
+BEGIN:VEVENT
+UID:univ-final-look-2027@workout.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+SUMMARY:유니버시티 파이널 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.10.25에 접수를 마감했어요.\nhtt
+ ps://www.bodybuilding.or.kr/contest_city/?idx=174214214&bmode=view\n정
+ 리한 쪽: https://soejaengideul.com/c/univ-final/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:유니버시티 파이널 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

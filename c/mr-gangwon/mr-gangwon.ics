@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Mr. 강원 선발대회
+BEGIN:VEVENT
+UID:mr-gangwon-look-2027@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:미스터 강원 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2025.5.17에 접수를 마감했어요.\nhttp
+ s://www.bodybuilding.or.kr/contest_city/?idx=171530715&bmode=view\n정
+ 리한 쪽: https://soejaengideul.com/c/mr-gangwon/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:미스터 강원 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

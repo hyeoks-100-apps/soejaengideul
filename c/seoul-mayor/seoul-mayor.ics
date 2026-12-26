@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:서울시장배 보디빌딩대회
+BEGIN:VEVENT
+UID:seoul-mayor-look-2027@workout.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:서울시장배 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2025.9.2에 접수를 마감했어요.\nhttps
+ ://www.bodybuilding.or.kr/contest_city/?idx=172867825&bmode=view\n정리
+ 한 쪽: https://soejaengideul.com/c/seoul-mayor/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:서울시장배 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
