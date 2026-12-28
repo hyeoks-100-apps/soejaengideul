@@ -30,9 +30,10 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:킹 오브 더 테이블 서울
-DESCRIPTION:https://www.armwrestling.or.kr/competition\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
- /soejaengideul.com/c/kott-seoul/
+DESCRIPTION:서울 성동 · 대한적십자사 서울지사 2층\nhttps:
+ //www.armwrestling.or.kr/competition\n날짜는 바뀔 수 있어요. 
+ 공식 안내를 확인하세요.\n정리한 쪽: https://soejaengideul.
+ com/c/kott-seoul/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

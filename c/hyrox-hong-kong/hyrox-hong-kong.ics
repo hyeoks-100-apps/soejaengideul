@@ -9,9 +9,10 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270111
 SUMMARY:하이록스 홍콩
-DESCRIPTION:https://hyroxsouthkorea.com/event/hyrox-hong-kong/\n날짜는
-  바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽:
-  https://soejaengideul.com/c/hyrox-hong-kong/
+DESCRIPTION:홍콩 · 아시아월드 엑스포\nhttps://hyroxsouthkorea.
+ com/event/hyrox-hong-kong/\n날짜는 바뀔 수 있어요. 공식 안
+ 내를 확인하세요.\n정리한 쪽: https://soejaengideul.com/c/hyro
+ x-hong-kong/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

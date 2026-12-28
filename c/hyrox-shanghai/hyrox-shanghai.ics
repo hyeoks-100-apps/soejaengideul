@@ -9,9 +9,10 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270301
 SUMMARY:하이록스 상하이
-DESCRIPTION:https://hyroxsouthkorea.com/event/hyrox-shanghai/\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
- https://soejaengideul.com/c/hyrox-shanghai/
+DESCRIPTION:상하이 엑스포 전시관 1호관\nhttps://hyroxsouthkore
+ a.com/event/hyrox-shanghai/\n날짜는 바뀔 수 있어요. 공식 안
+ 내를 확인하세요.\n정리한 쪽: https://soejaengideul.com/c/hyro
+ x-shanghai/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

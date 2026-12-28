@@ -9,9 +9,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:ROKPL 리턴 오브 더 킹
-DESCRIPTION:https://rokpl.com/events\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.\n정리한 쪽: https://soejaengideul.com
- /c/rokpl-king/
+DESCRIPTION:부산\nhttps://rokpl.com/events\n날짜는 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://soejaengi
+ deul.com/c/rokpl-king/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -9,9 +9,9 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:몬스터짐 NPC 리저널
-DESCRIPTION:https://www.ifbbpro.com/2027-npc-worldwide-contest-schedule/\
- n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
- 리한 쪽: https://soejaengideul.com/c/monsterzym-regional/
+DESCRIPTION:경기\nhttps://www.ifbbpro.com/2027-npc-worldwide-contest-sc
+ hedule/\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세
+ 요.\n정리한 쪽: https://soejaengideul.com/c/monsterzym-regional/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

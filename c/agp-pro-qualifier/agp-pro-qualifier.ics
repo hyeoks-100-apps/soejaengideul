@@ -30,9 +30,10 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 SUMMARY:AGP 프로 퀄리파이어
-DESCRIPTION:https://ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://soejae
- ngideul.com/c/agp-pro-qualifier/
+DESCRIPTION:파주 · 엠파이브 방송센터 (문발로 220)\nhttps://
+ ifbbprokorea.com/schedule/\n날짜는 바뀔 수 있어요. 공식 안
+ 내를 확인하세요.\n정리한 쪽: https://soejaengideul.com/c/agp-
+ pro-qualifier/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

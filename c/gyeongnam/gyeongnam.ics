@@ -25,9 +25,9 @@ DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:경남 챔피언십
-DESCRIPTION:https://www.bodybuilding.or.kr/contest_city/?idx=176955824&bm
- ode=view\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세
- 요.\n정리한 쪽: https://soejaengideul.com/c/gyeongnam/
+DESCRIPTION:경남\nhttps://www.bodybuilding.or.kr/contest_city/?idx=1769
+ 55824&bmode=view\n날짜는 바뀔 수 있어요. 공식 안내를 확
+ 인하세요.\n정리한 쪽: https://soejaengideul.com/c/gyeongnam/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

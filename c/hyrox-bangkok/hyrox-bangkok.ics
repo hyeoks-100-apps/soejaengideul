@@ -9,9 +9,10 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270215
 SUMMARY:하이록스 방콕
-DESCRIPTION:https://hyroxsouthkorea.com/event/hyrox-bangkok/\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
- https://soejaengideul.com/c/hyrox-bangkok/
+DESCRIPTION:방콕 · 바이텍 전시장 (방나)\nhttps://hyroxsouthkor
+ ea.com/event/hyrox-bangkok/\n날짜는 바뀔 수 있어요. 공식 안
+ 내를 확인하세요.\n정리한 쪽: https://soejaengideul.com/c/hyro
+ x-bangkok/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

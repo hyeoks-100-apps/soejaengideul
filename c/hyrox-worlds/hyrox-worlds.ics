@@ -9,9 +9,10 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270614
 SUMMARY:하이록스 월드챔피언십
-DESCRIPTION:https://hyroxsouthkorea.com/event/puma-hyrox-world-championsh
- ips-hong-kong/\n날짜는 바뀔 수 있어요. 공식 안내를 확인
- 하세요.\n정리한 쪽: https://soejaengideul.com/c/hyrox-worlds/
+DESCRIPTION:홍콩 · 아시아월드 엑스포\nhttps://hyroxsouthkorea.
+ com/event/puma-hyrox-world-championships-hong-kong/\n날짜는 바뀔 
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /soejaengideul.com/c/hyrox-worlds/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

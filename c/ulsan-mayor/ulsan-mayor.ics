@@ -4,10 +4,10 @@ PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
 X-WR-CALNAME:울산시장배 생활체육 보디빌딩
 BEGIN:VEVENT
-UID:ulsan-mayor-look-2029@workout.gadeul
+UID:ulsan-mayor-look-2027@workout.gadeul
 DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20290816
-DTEND;VALUE=DATE:20290817
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
 SUMMARY:울산시장배 접수 열렸는지 보기
 DESCRIPTION:지난번에는 2023.9.15에 접수를 마감했어요.\nhttp
  s://www.bodybuilding.or.kr/contest_city/?idx=174937240&bmode=view\n정

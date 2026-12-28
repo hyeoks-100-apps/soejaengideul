@@ -4,10 +4,10 @@ PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
 X-WR-CALNAME:인천시장배 전국 피트니스
 BEGIN:VEVENT
-UID:incheon-fitness-look-2028@workout.gadeul
+UID:incheon-fitness-look-2027@workout.gadeul
 DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20280608
-DTEND;VALUE=DATE:20280609
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
 SUMMARY:인천시장배 접수 열렸는지 보기
 DESCRIPTION:지난번에는 2026.6.15에 접수를 시작했어요.\nhttp
  s://www.bodybuilding.or.kr/contest_kr/?idx=171862206&bmode=view\n정리
